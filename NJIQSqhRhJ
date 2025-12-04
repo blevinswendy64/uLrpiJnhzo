@@ -1,0 +1,11 @@
+import random
+
+# Tạo một list chứa 10 số ngẫu nhiên từ 1 đến 100
+random_list = [random.randint(1, 100) for _ in range(10)]
+
+# Tìm số lớn nhất trong list
+max_num = max(random_list)
+
+# In ra số lớn nhất và list ban đầu
+print(f"Số lớn nhất trong list là: {max_num}")
+print(f"List ban đầu: {random_list}")
